@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Armada Cafe – Cairo | Open 24/7</title>
+<meta name="description" content="Armada Cafe – A modern social café in Cairo offering coffee, drinks, late-night vibes, and a relaxing atmosphere. Open 24/7.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-logo">ARMADA</div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">ARMADA</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#" class="nav-cta" onclick="openModal()">Reserve</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <span class="hero-tag">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
+      Est. Cairo, Egypt
+    </span>
+    <h1 class="hero-title">ARMADA<br><span>CAFE</span></h1>
+    <p class="hero-sub">Good Vibes &nbsp;•&nbsp; Coffee &nbsp;•&nbsp; Chill &nbsp;•&nbsp; Open 24/7</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-primary">View Menu</a>
+      <a href="#" class="btn-outline" onclick="openModal(); return false;">Reserve a Table</a>
+      <a href="#contact" class="btn-outline">Contact Us</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <span class="section-label">Who We Are</span>
+      <h2 class="section-title">A Place to <em>Relax,</em><br>Connect & Enjoy</h2>
+      <div class="section-divider"></div>
+      <p>Armada Cafe is a modern social café in the heart of Cairo, offering specialty coffee, refreshing drinks, and a late-night atmosphere you won't find anywhere else.</p>
+      <p>Whether you're catching up with friends, squeezing in a work session, or simply unwinding — our doors are open <strong style="color:var(--gold)">24 hours a day, 7 days a week.</strong></p>
+      <div class="about-cards">
+        <div class="about-card">
+          <div class="about-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Open 24/7</h3>
+          <p>We never close. Day or night, Armada is always here for you.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <h3>Affordable</h3>
+          <p>Premium experience from just E£1 to E£200. Quality for everyone.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Cozy Atmosphere</h3>
+          <p>Warm lighting, comfortable seating, good music. Pure vibes.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-card-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Fast Service</h3>
+          <p>Your order, your way — hot, fresh and fast every single time.</p>
+        </div>
+      </div>
+    </div>
+    <div class="about-image reveal">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80" alt="Armada Cafe Interior">
+      <div class="about-image-frame"></div>
+      <div class="about-badge">
+        <div class="num">24/7</div>
+        <div class="label">Always Open</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Menu -->
+<section id="menu">
+  <div class="menu-header reveal">
+    <span class="section-label">What We Serve</span>
+    <h2 class="section-title">Our <em>Menu</em></h2>
+    <div class="section-divider" style="margin:24px auto"></div>
+    <p style="color:var(--text-dim); font-size:0.95rem">Fresh, crafted with love. Every item made to perfection.</p>
+  </div>
+  <div class="menu-tabs">
+    <button class="menu-tab active" onclick="filterMenu('coffee', this)">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+      Coffee
+    </button>
+    <button class="menu-tab" onclick="filterMenu('juice', this)">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="2" x2="8" y2="6"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/><path d="M7 8l-2 12h14L17 8z"/></svg>
+      Fresh Juice
+    </button>
+    <button class="menu-tab" onclick="filterMenu('dessert', this)">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2 1 2 1"/><line x1="2" y1="21" x2="22" y2="21"/><line x1="7" y1="8" x2="7" y2="4"/><line x1="12" y1="8" x2="12" y2="2"/><line x1="17" y1="8" x2="17" y2="4"/></svg>
+      Desserts
+    </button>
+    <button class="menu-tab" onclick="filterMenu('snack', this)">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+      Snacks
+    </button>
+  </div>
+  <div class="menu-grid" id="menuGrid"></div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+  <div class="gallery-header reveal">
+    <span class="section-label">Our Space</span>
+    <h2 class="section-title">Visual <em>Experience</em></h2>
+  </div>
+
+  <div class="gallery-grid reveal">
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85" alt="Coffee Art">
+      <div class="gallery-overlay"><span>Coffee Art</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=700&q=85" alt="Interior">
+      <div class="gallery-overlay"><span>Interior</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=700&q=85" alt="Ambience">
+      <div class="gallery-overlay"><span>Ambience</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=700&q=85" alt="Night Vibes">
+      <div class="gallery-overlay"><span>Night Vibes</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1542778151-e78e6cc7c1f5?w=700&q=85" alt="Desserts">
+      <div class="gallery-overlay"><span>Desserts</span></div>
+    </div>
+  </div>
+
+  <div class="gallery-bottom reveal">
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600&q=85" alt="Snacks">
+      <div class="gallery-overlay"><span>Snacks</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=85" alt="Cafe Vibes">
+      <div class="gallery-overlay"><span>Cafe Vibes</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=85" alt="Fresh Bakes">
+      <div class="gallery-overlay"><span>Fresh Bakes</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Popular Times -->
+<section id="times">
+  <div class="times-inner">
+    <div class="times-header reveal">
+      <span class="section-label">Visit Planning</span>
+      <h2 class="section-title">Popular <em>Times</em></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="times-note reveal">Usually busier during evening and midnight hours — come early for a quiet spot.</div>
+    <div class="times-chart reveal" id="timesChart"></div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews">
+  <div class="reviews-header reveal">
+    <span class="section-label">What People Say</span>
+    <h2 class="section-title">Guest <em>Reviews</em></h2>
+  </div>
+  <div class="rating-summary reveal">
+    <div class="rating-big">3.4</div>
+    <div class="rating-info">
+      <div class="stars">★★★☆☆</div>
+      <p>Based on 35 Google Reviews</p>
+    </div>
+  </div>
+  <div class="reviews-slider reveal">
+    <div class="reviews-track" id="reviewsTrack"></div>
+  </div>
+  <div class="slider-nav">
+    <button class="slider-btn" onclick="slideReviews(-1)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <button class="slider-btn" onclick="slideReviews(1)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="reveal">
+      <span class="section-label">Find Us</span>
+      <h2 class="section-title">Get in <em>Touch</em></h2>
+      <div class="section-divider"></div>
+      <div class="contact-info-item">
+        <div class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <h4>Address</h4>
+          <p>29 Abd El-Hameed Badawi, Al Matar,<br>El Nozha, Cairo Governorate, Egypt</p>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p>Open 24 Hours, 7 Days a Week</p>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+        </div>
+        <div>
+          <h4>Price Range</h4>
+          <p>E£1 – E£200 per person</p>
+        </div>
+      </div>
+      <div class="social-buttons">
+        <a href="https://wa.me/201000000000" target="_blank" class="social-btn whatsapp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+        <a href="https://instagram.com/armadacafe" target="_blank" class="social-btn instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          Instagram
+        </a>
+      </div>
+      <div class="contact-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3451.1!2d31.3468064!3d30.1171445!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145815001aaa7b69%3A0xefab41b711472365!2sArmada+Cafe!5e0!3m2!1sen!2seg!4v1716000000000!5m2!1sen!2seg" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+    <div class="reveal">
+      <span class="section-label">Say Hello</span>
+      <h2 class="section-title" style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:30px">Send Us a <em>Message</em></h2>
+      <div class="contact-form">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="Ahmed Mohamed">
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+20 100 000 0000">
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell us something..."></textarea>
+        </div>
+        <button class="btn-primary" style="width:100%;text-align:center" onclick="formSubmit(this)">Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-logo">ARMADA</div>
+  <p class="footer-tagline">Good Vibes • Coffee • Chill • Open 24/7</p>
+  <div class="footer-links">
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <p class="footer-copy">© 2025 Armada Cafe, Cairo. All rights reserved.</p>
+</footer>
+
+<!-- Floating Buttons -->
+<div class="floating-btns">
+  <button class="float-btn float-music" id="musicBtn" title="Toggle Ambient Music" onclick="toggleMusic()">
+    <svg id="musicIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+  </button>
+  <a href="https://wa.me/201000000000" target="_blank" class="float-btn float-wa" title="WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  </a>
+  <a href="https://instagram.com/armadacafe" target="_blank" class="float-btn float-ig" title="Instagram">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+  </a>
+</div>
+
+<!-- Reservation Modal -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <h2>Reserve a Table</h2>
+    <p>Book your spot at Armada Cafe — we'll confirm your reservation shortly.</p>
+    <div class="contact-form">
+      <div class="modal-row">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" placeholder="+20 ...">
+        </div>
+      </div>
+      <div class="modal-row">
+        <div class="form-group">
+          <label>Date</label>
+          <input type="date">
+        </div>
+        <div class="form-group">
+          <label>Time</label>
+          <input type="time">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Number of Guests</label>
+        <input type="number" placeholder="2" min="1" max="20">
+      </div>
+      <div class="form-group">
+        <label>Special Requests</label>
+        <textarea placeholder="Any special requests?"></textarea>
+      </div>
+      <button class="btn-primary" style="width:100%" onclick="reserveSubmit(this)">Confirm Reservation</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
